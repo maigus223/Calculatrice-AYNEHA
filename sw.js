@@ -1,7 +1,7 @@
 // Concepteur et créateur : Mahamadou Issiaka MAIGA (MAIGUS)
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Changer VERSION à chaque mise en ligne (même numéro que version.txt et manifest.json).
-const VERSION = '2.0';
+const VERSION = '2.0.1';
 const CACHE_NAME = 'ayneha-calc-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.json', './ayneha-pro.woff2',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png'];

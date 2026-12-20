@@ -2,7 +2,7 @@
   "name": "Calculatrice AYNEHA",
   "short_name": "AYNEHA Calc",
   "description": "Calculatrice en chiffres AYNEHA, de droite à gauche. Concepteur et créateur : Mahamadou Issiaka MAIGA (MAIGUS).",
-  "version": "2.0",
+  "version": "2.0.1",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",

@@ -13,6 +13,9 @@ Site officiel : https://ayneha.org
 - Les milliers sont séparés par un petit point orange ; la virgule décimale est un rond posé en bas
 - Jusqu'à 15 chiffres ; au-delà, la calculatrice affiche « Erreur »
 
+## Version 2.0.1
+- Police **Ayneha Pro 4.0** (même police que le site ayneha.org)
+
 ## Version 2.0
 - Chiffres affichés avec la police **Ayneha Pro** (plan 16, U+10FF7C-U+10FF85) au lieu d'images
 - Thème bleu nuit et orange, nouveau logo
